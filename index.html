@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auditory Cognition Group</title>
+<meta name="claude:search" content="Website of a university research group studying the psychology and neuroscience of listening and speech perception. A home page with a speech spectrogram hero and four photo tiles leads to Projects, People, Publications and Resources pages, with contact details and funders. Deep green and white with yellow accents, built as a single page for GitHub Pages.">
+<meta name="description" content="Auditory Cognition Group — the psychology and neuroscience of listening and speech perception.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#06140a);--ink:light-dark(#0f1d13,#e6efe8);--soft:light-dark(#4b5e50,#a3b8a8);--band:#033803;--band2:#0b4d12;--panel:light-dark(#f1f5f1,#0c2112);--line:light-dark(#dbe4dc,#1b3a22);--acc:#f2c200;--link:light-dark(#0b6b1a,#8fdc9b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:20}.skip:focus{left:8px}
+header{background:var(--band);color:#fff;position:sticky;top:0;z-index:10}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:900 19px "Red Hat Display",sans-serif;flex:none}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{color:#d3e6d5;text-decoration:none;padding:10px 12px;font-weight:500;font-size:15px;white-space:nowrap}
+nav a:hover{color:#fff}
+nav a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 var(--acc)}
+@media(max-width:820px){.logo span{display:none}nav a{padding:10px 8px;font-size:14px}}
+.crumbs{background:var(--band2);color:#cfe3d2;font-size:14px}
+.crumbs .wrap{padding-block:8px}
+.crumbs a{color:#fff}
+</style>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="Auditory Cognition Group home">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="#fff"/><path d="M6 15h2M10 9v12M14 5v20M18 10v10M22 7v16M26 13v4" stroke="#033803" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Auditory Cognition Group</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#home">Home</a><a href="#projects">Projects</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#resources">Resources</a>
+    </nav>
+  </div>
+  <div class="crumbs"><div class="wrap" id="crumbs"><a href="#home">Auditory Cognition Group</a> › Home</div></div>
+</header>
+
+<main id="main">
+
+<style>
+.view[hidden]{display:none}
+.hero{background:var(--band);color:#fff;padding:clamp(36px,6vw,64px) 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px);font-weight:900;margin-bottom:18px}
+.hero p{color:#d3e6d5;font-size:18px;margin:0 0 14px;max-width:54ch}
+.hero figure{margin:0}
+.hero figure a{display:block;border-radius:16px;overflow:hidden;aspect-ratio:16/10}
+.hero figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.hero figure a:hover img{transform:scale(1.03)}
+.hero figcaption{font-size:13px;color:#b8d2bb;padding:10px 0 28px}
+@media(max-width:840px){.hero .wrap{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:clamp(40px,6vw,72px) 0}
+.tile{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:var(--panel);color:var(--ink);text-decoration:none;transition:transform .15s,box-shadow .15s}
+.tile:hover{transform:translateY(-3px);box-shadow:0 10px 30px #03380326}
+.tile img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.tile div{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tile h2{font-size:24px;font-weight:900}
+.tile p{margin:0;color:var(--soft);font-size:15px}
+.tile span{margin-top:auto;padding-top:8px;font-weight:600;color:var(--link)}
+@media(max-width:960px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tiles{grid-template-columns:1fr}}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;padding-bottom:clamp(48px,7vw,88px)}
+.box{border:1.5px solid var(--line);border-radius:18px;padding:26px}
+.box h2{font-size:22px;margin-bottom:10px}
+.box p{margin:0 0 8px}
+.funders{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.funders span{padding:8px 14px;border-radius:999px;background:var(--panel);font-weight:600;font-size:14px}
+@media(max-width:760px){.info{grid-template-columns:1fr}}
+</style>
+<div class="view" id="v-home">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Auditory Cognition Group</h1>
+        <p>We study the psychology and neuroscience of listening, with a particular focus on how we perceive speech.</p>
+        <p>Our experiments with human volunteers combine behavioural testing with brain recordings from electrophysiology (EEG) and functional neuroimaging (fMRI).</p>
+      </div>
+      <figure>
+        <a href="#projects" aria-label="See our projects"><img src="images/spectrogram.jpg" alt="Spectrogram of speech showing sound frequencies changing over time" width="1600" height="1005"></a>
+        <figcaption>Speech frequencies</figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="tiles" id="tiles"></div>
+    <div class="info">
+      <div class="box">
+        <h2>Funding</h2>
+        <p>Our research is funded by:</p>
+        <div class="funders" id="funders"></div>
+      </div>
+      <div class="box" id="contact"></div>
+    </div>
+  </div>
+</div>
+
+<style>
+.page{padding:clamp(36px,6vw,64px) 0 clamp(48px,7vw,88px)}
+.page h1{font-size:clamp(34px,5vw,48px);font-weight:900;margin-bottom:10px}
+.intro{color:var(--soft);max-width:65ch;margin:0 0 28px;font-size:17px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.toc a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--panel);text-decoration:none;font-weight:600;font-size:14px;color:var(--ink)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,44px);padding:36px 0;border-top:1px solid var(--line);align-items:start}
+.proj h2{font-size:28px;font-weight:900;margin-bottom:12px}
+.proj p{margin:0 0 12px;max-width:62ch}
+.proj figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.proj figcaption{font-size:14px;font-style:italic;color:#4b5e50;margin-top:10px}
+.proj.noimg{grid-template-columns:1fr}
+@media(max-width:820px){.proj{grid-template-columns:1fr}}
+</style>
+<div class="view" id="v-projects" hidden>
+  <div class="wrap page">
+    <h1>Projects</h1>
+    <p class="intro">Three connected lines of research on how listeners make sense of speech.</p>
+    <ul class="toc" id="ptoc"></ul>
+    <div id="plist"></div>
+  </div>
+</div>
+
+<style>
+.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px;margin-bottom:44px}
+.card{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;padding:24px;border-radius:18px;background:var(--panel);align-items:start}
+.card.pi{grid-column:1/-1;background:var(--band);color:#fff;grid-template-columns:160px minmax(0,1fr)}
+.card.pi a{color:#cdeccf}.card.pi .role,.card.pi .fund{color:#cfe3d2}
+.ph{width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;background:var(--line)}
+.card.pi .ph{border:4px solid var(--acc)}
+.card h3{font-size:22px;font-weight:700}
+.role{display:block;color:var(--soft);font-size:14px;font-weight:600;margin:2px 0 10px}
+.card p{margin:0 0 10px;font-size:15.5px;max-width:75ch}
+.fund{font-size:14px;color:var(--soft)}
+.alum{list-style:none;padding:0;margin:0 0 44px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.alum li{padding:16px 18px;border:1.5px solid var(--line);border-radius:14px;font-size:15px;color:var(--soft)}
+.alum b{display:block;font-size:16px;color:var(--ink)}
+.join{background:var(--panel);border-left:6px solid var(--acc);border-radius:14px;padding:26px}
+.join h2{font-size:28px;margin-bottom:10px}
+.join p{margin:0 0 10px;max-width:70ch}
+h2.sec{font-size:24px;font-weight:900;margin:0 0 16px}
+@media(max-width:520px){.card,.card.pi{grid-template-columns:1fr}.ph{width:120px}}
+</style>
+<div class="view" id="v-people" hidden>
+  <div class="wrap page">
+    <h1>People</h1>
+    <p class="intro">Current members, alumni and how to join the group.</p>
+    <h2 class="sec">Current members</h2>
+    <div class="ppl" id="current"></div>
+    <h2 class="sec">Alumni</h2>
+    <ul class="alum" id="alumni"></ul>
+    <div class="join" id="joinus"></div>
+  </div>
+</div>
+
+<style>
+.pubgroup{padding:28px 0;border-top:1px solid var(--line)}
+.pubgroup h2{font-size:24px;font-weight:900;margin-bottom:14px}
+.pubgroup ol{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.pubgroup li{padding-left:18px;border-left:3px solid var(--line);max-width:95ch}
+.pubgroup li:hover{border-color:var(--band)}
+.pubgroup .t{font-weight:600}
+.pubgroup .j{font-style:italic}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--acc);color:#1d1600;margin-left:6px;vertical-align:1px}
+.pl{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;font-weight:600;margin-top:4px}
+.search{width:100%;max-width:480px;font:inherit;font-size:16px;height:46px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);margin-bottom:12px}
+.search:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+<div class="view" id="v-publications" hidden>
+  <div class="wrap page">
+    <h1>Publications</h1>
+    <p class="intro">Grouped by research theme, newest first within each group.</p>
+    <input class="search" id="q" type="search" placeholder="Search by author, title, journal or year" aria-label="Search publications">
+    <div id="publist"></div>
+  </div>
+</div>
+
+<style>
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.res article{border-radius:18px;background:var(--panel);padding:24px;display:flex;flex-direction:column;gap:8px}
+.res .kind{font-size:13px;font-weight:700;color:var(--link)}
+.res h2{font-size:20px;font-weight:700}
+.res p{margin:0;color:var(--soft);font-size:15px}
+.res .pl{margin-top:auto;padding-top:10px}
+</style>
+<div class="view" id="v-resources" hidden>
+  <div class="wrap page">
+    <h1>Resources</h1>
+    <p class="intro">Data, stimuli and analysis code from our papers, shared openly on the Open Science Framework.</p>
+    <div class="res" id="reslist"></div>
+  </div>
+</div>
+
+</main>
+
+<style>
+footer{background:var(--band);color:#cfe3d2;font-size:15px;padding:40px 0 28px}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:28px}
+footer h2{font-size:16px;color:#fff;margin-bottom:10px}
+footer a{color:#fff}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer address{font-style:normal}
+footer .base{border-top:1px solid #ffffff26;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px}
+@media(max-width:720px){footer .cols{grid-template-columns:1fr}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h2>Auditory Cognition Group</h2><ul><li><a href="#projects">Projects</a></li><li><a href="#people">People</a></li><li><a href="#publications">Publications</a></li><li><a href="#resources">Resources</a></li></ul></div>
+      <div><h2>Contact us</h2><address id="faddr"></address></div>
+      <div><h2>Links</h2><ul id="social"></ul></div>
+    </div>
+    <div class="base"><span>© <span id="yr">2026</span> Auditory Cognition Group, University of Sussex</span><span>Hosted on <a href="https://pages.github.com/" rel="noopener">GitHub Pages</a></span></div>
+  </div>
+</footer>
+
+<script>
+/* ===================== EDIT YOUR CONTENT HERE ===================== */
+const DATA = {
+  lab: 'Auditory Cognition Group',
+  contact: { email: 'E.Sohoglu@sussex.ac.uk', address: ['Sussex House, Falmer', 'Brighton, BN1 9RH', 'United Kingdom'] },
+  funders: ['University of Sussex', 'Academy of Medical Sciences'],
+  links: [['Ediz Sohoglu’s Sussex profile', 'https://profiles.sussex.ac.uk/p161597-ediz-sohoglu'], ['Open Science Framework', 'https://osf.io/b2jpt/']],
+
+  tiles: [
+    ['projects', 'Projects', 'What we study and how.', 'images/waveform.jpg', 'Speech waveform'],
+    ['people', 'People', 'Current members, alumni and how to join.', 'images/campus.jpg', 'Students walking up steps on campus'],
+    ['publications', 'Publications', 'Papers grouped by research theme.', 'images/publications.jpg', 'Shelves of books'],
+    ['resources', 'Resources', 'Open data, stimuli and analysis code.', 'images/headphones.jpg', 'Headphones used in listening experiments']
+  ],
+
+  projects: [
+    { id: 'predictive', title: 'The predictive brain',
+      text: ['How does the brain use predictions to recognise words? We build computational models of how listeners anticipate upcoming speech sounds and test them against EEG recordings from volunteers listening to speech.',
+             'Prediction is especially useful in noisy conditions. Hearing the start of a word like “lavish” narrows down which sounds can come next, helping the brain identify the word even when parts of it are masked.'],
+      img: 'images/predictive-coding.jpg', alt: 'Diagram: heard speech sounds narrow down word candidates, which predict upcoming speech sounds; predictions are correlated with EEG',
+      caption: 'As each speech sound is heard, the set of candidate words shrinks and predictions for the next sound sharpen. We compare these model predictions with EEG responses.' },
+    { id: 'learning', title: 'Perceptual learning',
+      text: ['How do listeners learn to understand degraded speech, such as the sound delivered by a cochlear implant? We simulate this kind of degradation for normal-hearing listeners and track how their perception improves with training.',
+             'Using behavioural tests and brain recordings, we ask what changes in the brain as learning happens. MEG data point to changes in the superior temporal gyrus.'],
+      img: 'images/perceptual-learning-brain.jpg', alt: 'Brain surface with highlighted activity in the superior temporal gyrus',
+      caption: 'Brain regions where activity changes as listeners learn to understand degraded speech, including the superior temporal gyrus.' },
+    { id: 'differences', title: 'Individual differences in speech perception ability',
+      text: ['Some people understand speech in noisy places far better than others. We measure speech-in-noise performance across many listeners and relate it to other perceptual and cognitive abilities, such as working memory and attention, to find out what explains these differences.'] }
+  ],
+
+  people: [
+    { name: 'Dr Ediz Sohoglu', role: 'Principal Investigator', pi: true, photo: 'images/ediz-sohoglu.jpg', email: 'E.Sohoglu@sussex.ac.uk',
+      profile: 'https://profiles.sussex.ac.uk/p161597-ediz-sohoglu',
+      bio: 'Ediz has been a Lecturer in Psychology at the University of Sussex since 2019. He leads the group’s research on how the brain predicts and learns to understand speech.' },
+    { name: 'Dominic West', role: 'PhD student', photo: 'images/dominic-west.jpg', email: 'dsw27@sussex.ac.uk',
+      fund: 'Funded by a be.AI Leverhulme Doctoral Scholarship.',
+      bio: 'Dominic studies how the brain predicts upcoming speech sounds during comprehension, particularly when attention is directed elsewhere.' },
+    { name: 'Katerina Tampouraki', role: 'PhD student', photo: 'images/katerina-tampouraki.jpg', email: 'A.Tampouraki@sussex.ac.uk',
+      bio: 'Katerina joined the group in 2024. She investigates how speech prediction differs with age when listening in noise, using EEG and Bayesian modelling.' }
+  ],
+
+  alumni: [
+    ['Ellie Ambridge', 'PhD student; studied learning of degraded, cochlear-implant-like speech using EEG'],
+    ['James Webb', 'PhD student; thesis on perceptual learning and predictive coding of degraded speech (2023)'],
+    ['Connor Doyle', 'Research assistant; predictive brain mechanisms in speech perception'],
+    ['Megan Dodds', 'Research assistant (joined as a placement student, 2022)'],
+    ['Viviana Tarnowska', 'Research assistant (joined as a placement student, 2022)']
+  ],
+
+  join: ['We welcome enquiries from prospective PhD students. Funded studentships are available through the School of Psychology and the Sussex Neuroscience programme, and are usually advertised between October and December.',
+         'If you are interested, please email Dr Ediz Sohoglu with a short description of your research interests.'],
+
+  publications: [
+    { group: 'The predictive brain', items: [
+      { a: 'Sohoglu, E., Beckers, L., & Davis, M. H.', y: 2024, t: 'Convergent neural signatures of speech prediction error are a biological marker for spoken word recognition', j: 'Nature Communications', data: 'https://osf.io/wjd4s/' },
+      { a: 'Cope, T. E., Sohoglu, E., et al.', y: 2023, t: 'Temporal lobe perceptual predictions for speech are instantiated in motor cortex and reconciled by inferior frontal cortex', j: 'Cell Reports', doi: '10.1016/j.celrep.2023.112422' },
+      { a: 'Sohoglu, E., & Davis, M. H.', y: 2020, t: 'Rapid computations of spectrotemporal prediction error support perception of degraded speech', j: 'eLife', v: '9, e58077', doi: '10.7554/eLife.58077', data: 'https://osf.io/b2jpt/' },
+      { a: 'Cope, T. E., Sohoglu, E., et al.', y: 2017, t: 'Evidence for causal top-down frontal contributions to predictive processes in speech perception', j: 'Nature Communications', v: '8, 2154', doi: '10.1038/s41467-017-01958-7' },
+      { a: 'Sohoglu, E., & Davis, M. H.', y: 2016, t: 'Perceptual learning of degraded speech by minimizing prediction error', j: 'Proceedings of the National Academy of Sciences', v: '113, E1747–E1756', doi: '10.1073/pnas.1523266113' },
+      { a: 'Sohoglu, E., Peelle, J. E., Carlyon, R. P., & Davis, M. H.', y: 2014, t: 'Top-down influences of word knowledge on acoustic encoding during speech perception', j: 'Journal of Experimental Psychology: Human Perception and Performance', v: '40, 186–199' },
+      { a: 'Sohoglu, E., Peelle, J. E., Carlyon, R. P., & Davis, M. H.', y: 2012, t: 'Predictive top-down integration of prior knowledge during speech perception', j: 'Journal of Neuroscience', v: '32, 8443–8453', doi: '10.1523/JNEUROSCI.5069-11.2012' } ] },
+    { group: 'Perceptual learning', items: [
+      { a: 'Webb, J., & Sohoglu, E.', y: 2025, t: 'Perceptual learning of modulation filtered speech', j: 'Journal of Experimental Psychology: Human Perception and Performance', data: 'https://osf.io/v5udt/' },
+      { a: 'Sohoglu, E., & Davis, M. H.', y: 2016, t: 'Perceptual learning of degraded speech by minimizing prediction error', j: 'Proceedings of the National Academy of Sciences', v: '113, E1747–E1756', doi: '10.1073/pnas.1523266113' },
+      { a: 'Amitay, S., Halliday, L., Taylor, J., Sohoglu, E., & Moore, D. R.', y: 2010, t: 'Motivation and intelligence drive auditory perceptual learning', j: 'PLoS ONE', v: '5, e9816', doi: '10.1371/journal.pone.0009816' } ] },
+    { group: 'Individual differences in speech perception ability', items: [
+      { a: 'Cope, T. E., Sohoglu, E., et al.', y: 2023, t: 'Temporal lobe perceptual predictions for speech are instantiated in motor cortex and reconciled by inferior frontal cortex', j: 'Cell Reports', doi: '10.1016/j.celrep.2023.112422' },
+      { a: 'Cope, T. E., Sohoglu, E., et al.', y: 2017, t: 'Evidence for causal top-down frontal contributions to predictive processes in speech perception', j: 'Nature Communications', v: '8, 2154', doi: '10.1038/s41467-017-01958-7' } ] },
+    { group: 'Other', items: [
+      { a: 'Andermane, N., Bauer, M., Sohoglu, E., Simner, J., & Ward, J.', y: 2023, t: 'A phenomenological cartography of misophonia and other forms of sound intolerance', j: 'iScience', v: '26, 106299', doi: '10.1016/j.isci.2023.106299' },
+      { a: 'van Bree, S., Sohoglu, E., Davis, M. H., & Zoefel, B.', y: 2021, t: 'Sustained neural rhythms reveal endogenous oscillations supporting speech perception', j: 'PLOS Biology', v: '19, e3001142', doi: '10.1371/journal.pbio.3001142' },
+      { a: 'Sohoglu, E., Kumar, S., Chait, M., & Griffiths, T. D.', y: 2020, t: 'Multivoxel codes for representing and integrating acoustic features in human cortex', j: 'NeuroImage', v: '217, 116661', doi: '10.1016/j.neuroimage.2020.116661' },
+      { a: 'Sohoglu, E., & Chait, M.', y: 2016, t: 'Detecting and representing predictable structure during auditory scene analysis', j: 'eLife', v: '5, e19113', doi: '10.7554/eLife.19113' } ] }
+  ],
+
+  resources: [
+    { kind: 'Data, stimuli and analysis code', title: 'Sohoglu and Davis (2020, eLife)', cite: 'Rapid computations of spectrotemporal prediction error support perception of degraded speech.', link: 'https://osf.io/b2jpt/' },
+    { kind: 'Data, stimuli and analysis code', title: 'Sohoglu, Beckers and Davis (2024, Nature Communications)', cite: 'Convergent neural signatures of speech prediction error are a biological marker for spoken word recognition.', link: 'https://osf.io/wjd4s/' },
+    { kind: 'Data, stimuli and analysis code', title: 'Webb and Sohoglu (2025, JEP:HPP)', cite: 'Perceptual learning of modulation filtered speech.', link: 'https://osf.io/v5udt/' }
+  ]
+};
+/* ================================================================== */
+{
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const $ = id => document.getElementById(id);
+  const ext = 'rel="noopener"';
+
+  $('tiles').innerHTML = DATA.tiles.map(([k, t, d, img, alt]) => `<a class="tile" href="#${k}"><img src="${esc(img)}" alt="${esc(alt)}" loading="lazy"><div><h2>${esc(t)}</h2><p>${esc(d)}</p><span>Go to ${esc(t.toLowerCase())} →</span></div></a>`).join('');
+
+  $('funders').innerHTML = DATA.funders.map(f => `<span>${esc(f)}</span>`).join('');
+  const C = DATA.contact, addr = C.address.map(esc).join('<br>');
+  $('contact').innerHTML = `<h2>Contact</h2><p>For any questions, please email <a href="mailto:${esc(C.email)}">${esc(C.email)}</a></p><p>${addr}</p>`;
+  $('faddr').innerHTML = `<a href="mailto:${esc(C.email)}">${esc(C.email)}</a><br>${addr}`;
+  $('social').innerHTML = DATA.links.map(([n, u]) => `<li><a href="${esc(u)}" ${ext}>${esc(n)}</a></li>`).join('');
+
+  $('ptoc').innerHTML = DATA.projects.map(p => `<li><a href="#projects" data-jump="p-${esc(p.id)}">${esc(p.title)}</a></li>`).join('');
+  $('plist').innerHTML = DATA.projects.map(p => `<article class="proj${p.img ? '' : ' noimg'}" id="p-${esc(p.id)}"><div><h2>${esc(p.title)}</h2>${p.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>${p.img ? `<figure><img src="${esc(p.img)}" alt="${esc(p.alt)}" loading="lazy"><figcaption>${esc(p.caption)}</figcaption></figure>` : ''}</article>`).join('');
+  $('ptoc').addEventListener('click', e => { const a = e.target.closest('[data-jump]'); if (a) { e.preventDefault(); $(a.dataset.jump).scrollIntoView({ behavior: 'smooth' }); } });
+
+  $('current').innerHTML = DATA.people.map(p => `<article class="card${p.pi ? ' pi' : ''}">
+      <img class="ph" src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">
+      <div><h3>${esc(p.name)}</h3><span class="role">${esc(p.role)}</span><p>${esc(p.bio)}</p>
+      <p><a href="mailto:${esc(p.email)}">${esc(p.email)}</a>${p.profile ? ` · <a href="${esc(p.profile)}" ${ext}>Full profile</a>` : ''}</p>
+      ${p.fund ? `<div class="fund">${esc(p.fund)}</div>` : ''}</div></article>`).join('');
+  $('alumni').innerHTML = DATA.alumni.map(([n, r]) => `<li><b>${esc(n)}</b>${esc(r)}</li>`).join('');
+  $('joinus').innerHTML = `<h2>Join us!</h2>${DATA.join.map(t => `<p>${esc(t)}</p>`).join('')}<p><a href="mailto:${esc(C.email)}">${esc(C.email)}</a></p>`;
+
+  const drawPubs = () => {
+    const q = $('q').value.trim().toLowerCase();
+    const html = DATA.publications.map(g => {
+      const items = g.items.filter(p => !q || [p.a, p.y, p.t, p.j].join(' ').toLowerCase().includes(q)).sort((a, b) => b.y - a.y);
+      return items.length ? `<section class="pubgroup"><h2>${esc(g.group)}</h2><ol>${items.map(p =>
+        `<li>${esc(p.a)} (${esc(p.y)}). <span class="t">${esc(p.t)}</span>. <span class="j">${esc(p.j)}</span>${p.v ? ', ' + esc(p.v) : ''}.${p.press ? '<span class="badge">In press</span>' : ''}
+        ${p.doi || p.data ? `<div class="pl">${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" ${ext}>DOI</a>` : ''}${p.data ? `<a href="${esc(p.data)}" ${ext}>Data &amp; code</a>` : ''}</div>` : ''}</li>`).join('')}</ol></section>` : '';
+    }).join('');
+    $('publist').innerHTML = html || '<p class="intro">No publications match that search.</p>';
+  };
+  $('q').addEventListener('input', drawPubs);
+  drawPubs();
+
+  $('reslist').innerHTML = DATA.resources.map(r => `<article><span class="kind">${esc(r.kind)}</span><h2>${esc(r.title)}</h2><p>${esc(r.cite)}</p><div class="pl"><a href="${esc(r.link)}" ${ext}>OSF project →</a></div></article>`).join('');
+
+  const names = { home: 'Home', projects: 'Projects', people: 'People', publications: 'Publications', resources: 'Resources' };
+  const route = () => {
+    const k = names[location.hash.slice(1)] ? location.hash.slice(1) : 'home';
+    document.querySelectorAll('.view').forEach(v => v.hidden = v.id !== 'v-' + k);
+    document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === '#' + k ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    $('crumbs').innerHTML = `<a href="#home">${esc(DATA.lab)}</a> › ${names[k]}`;
+    document.title = k === 'home' ? DATA.lab : `${names[k]} · ${DATA.lab}`;
+    window.scrollTo(0, 0);
+  };
+  addEventListener('hashchange', route);
+  route();
+  $('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
